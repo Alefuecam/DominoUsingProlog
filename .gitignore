@@ -1,0 +1,27 @@
+# Editor backups and temporary files
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# Prolog generated files
+*.qlf
+
+# Compiled files
+*.exe
+*.o
+*.obj
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+*.rar
+*.7z
